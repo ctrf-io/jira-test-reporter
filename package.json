@@ -55,7 +55,7 @@
 	"dependencies": {
 		"ctrf": "0.6.0",
 		"glob": "15.0.19",
-		"yargs": "18.2.0"
+		"yargs": "18.2.1"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.12",
